@@ -1,0 +1,5 @@
+{
+  "name": "Queens Games",
+  "description": "A logic puzzle game where you place one Queen in every row, column, and color region. Features randomly generated levels and AI-powered hints.",
+  "requestFramePermissions": []
+}
